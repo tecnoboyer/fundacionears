@@ -1,0 +1,971 @@
+{
+  "product": [
+    { "product_id": 1, "product_name": "Portland" },
+    { "product_id": 2, "product_name": "Vanier" },
+    { "product_id": 3, "product_name": "Wellington" },
+    { "product_id": 4, "product_name": "Hudson" },
+    { "product_id": 5, "product_name": "Rutherford" },
+    { "product_id": 6, "product_name": "Sussex" },
+    { "product_id": 7, "product_name": "Caledonia" },
+    { "product_id": 8, "product_name": "Labrador" },
+    { "product_id": 9, "product_name": "Cortes" },
+    { "product_id": 10, "product_name": "Conestoga" },
+    { "product_id": 11, "product_name": "Rockcliffe" },
+    { "product_id": 12, "product_name": "Westford Square" },
+    { "product_id": 13, "product_name": "Albion" },
+    { "product_id": 14, "product_name": "Trinity" },
+    { "product_id": 15, "product_name": "Cavendish II" },
+    { "product_id": 16, "product_name": "Lakeshore" },
+    { "product_id": 17, "product_name": "Steel City" },
+    { "product_id": 18, "product_name": "Hazelton" }
+  ],
+  "additive": [  
+    { "pigm_id": 1, "add_name": "Manganese", "max_capability_usage": 17.77 },
+    { "pigm_id": 2, "add_name": "420 Pigment", "max_capability_usage": 7.4 },
+    { "pigm_id": 3, "add_name": "Oak II", "max_capability_usage": 0.81 },
+    { "pigm_id": 4, "add_name": "Limestone", "max_capability_usage": 16.78 },
+    { "pigm_id": 5, "add_name": "Bentonite", "max_capability_usage": 17.56 },
+    { "pigm_id": 6, "add_name": "Red Art", "max_capability_usage": 18.70 },
+    { "pigm_id": 7, "add_name": "Zinc Oxide", "max_capability_usage": 1.20 }
+  ],
+  "kg_sbe_pigm": [
+    { "product_id": 2,  "pigm_id": { "1": 81740 } },
+    { "product_id": 3,  "pigm_id": { "2": 30566 } },
+    { "product_id": 4,  "pigm_id": { "1": 15252 } },
+    { "product_id": 8,  "pigm_id": { "1": 5002 } },
+    { "product_id": 7, "pigm_id": { "3": 2685 } },
+    { "product_id": 10, "pigm_id": { "1": 2298 } },
+    { "product_id": 12,  "pigm_id": { "1": 548 } },
+    { "product_id": 14, "pigm_id": { "1": 179, "6": 29661 } },
+    { "product_id": 15,  "pigm_id": { "5": 24065, "6": 24065 } },
+    { "product_id": 17, "pigm_id": { "1": 31, "4": 1567 } },
+    { "product_id": 18,  "pigm_id": { "4": 733, "7": 150, "6": 150 } },
+    { "product_id": 9,  "pigm_id": { "4": 43329 } }
+  ],
+    "car_per_kg": [
+    {"product_id": 2, "pigm_id": {"1": 53.37}},
+    {"product_id": 3, "pigm_id": {"2": 19.95}},
+    {"product_id": 4, "pigm_id": {"1": 9.96}},
+    {"product_id": 8, "pigm_id": {"1": 3.26}},
+    {"product_id": 7, "pigm_id": {"3": 1.75}},
+    {"product_id": 10, "pigm_id": {"1": 1.505}},
+    {"product_id": 12, "pigm_id": {"1": 0.35}},
+    {"product_id": 14, "pigm_id": {"1": 0.11, "6": 19.36}},
+    {"product_id": 15, "pigm_id": {"5": 15.71, "6": 15.72}},
+    {"product_id": 17, "pigm_id": {"1": 0.02, "4": 1.02}},
+    {"product_id": 18, "pigm_id": {"4": 0.48, "7": 0.1, "6": 0.1}},
+    {"product_id": 9, "pigm_id": {"4": 28.29}}
+  ],
+  "mix_per_week": [
+    {"product_id": 1, "proportion_id": 101, "mix": 0.0},
+    {"product_id": 2, "proportion_id": 102, "mix": 75.36},
+    {"product_id": 3, "proportion_id": 103, "mix": 81.42},
+    {"product_id": 4, "proportion_id": 104, "mix": 31.2},
+    {"product_id": 5, "proportion_id": 105, "mix": 0.0},
+    {"product_id": 6, "proportion_id": 106, "mix": 0.0},
+    {"product_id": 7, "proportion_id": 107, "mix": 24.18},
+    {"product_id": 8, "proportion_id": 108, "mix": 45.06},
+    {"product_id": 9, "proportion_id": 109, "mix": 73.98},
+    {"product_id": 10, "proportion_id": 110, "mix": 49.14},
+    {"product_id": 11, "proportion_id": 111, "mix": 0.0},
+    {"product_id": 12, "proportion_id": 112, "mix": 8.52},
+    {"product_id": 13, "proportion_id": 113, "mix": 0.0},
+    {"product_id": 14, "proportion_id": 114, "mix": 59.52},
+    {"product_id": 15, "proportion_id": 115, "mix": 70.74},
+    {"product_id": 16, "proportion_id": 116, "mix": 0.0},
+    {"product_id": 17, "proportion_id": 117, "mix": 4.74},
+    {"product_id": 18, "proportion_id": 118, "mix": 36.96}
+
+    ],
+    "sack_per_pallet":[
+    {"product_id": 1, "proportion_id": 101, "repenish": 0.0},
+    {"product_id": 2, "proportion_id": 102, "repenish": 0.0446},
+    {"product_id": 3, "proportion_id": 103, "repenish": 0.0482},
+    {"product_id": 4, "proportion_id": 104, "repenish": 0.0185},
+    {"product_id": 5, "proportion_id": 105, "repenish": 0.0},
+    {"product_id": 6, "proportion_id": 106, "repenish": 0.0},
+    {"product_id": 7, "proportion_id": 107, "repenish": 0.0143},
+    {"product_id": 8, "proportion_id": 108, "repenish": 0.0267},
+    {"product_id": 9, "proportion_id": 109, "repenish": 0.0438},
+    {"product_id": 10, "proportion_id": 110, "repenish": 0.0291},
+    {"product_id": 11, "proportion_id": 111, "repenish": 0.0},
+    {"product_id": 12, "proportion_id": 112, "repenish": 0.005},
+    {"product_id": 13, "proportion_id": 113, "repenish": 0.0},
+    {"product_id": 14, "proportion_id": 114, "repenish": 0.0352},
+    {"product_id": 15, "proportion_id": 115, "repenish": 0.0419},
+    {"product_id": 16, "proportion_id": 116, "repenish": 0.0},
+    {"product_id": 17, "proportion_id": 117, "repenish": 0.0028},
+    {"product_id": 18, "proportion_id": 118, "repenish": 0.0219}
+
+    ],
+    "sack_week": [
+    {"product_id": 2, "pigm_id": {"1": 53.37}},
+    {"product_id": 3, "pigm_id": {"2": 19.95}},
+    {"product_id": 4, "pigm_id": {"1": 9.96}},
+    {"product_id": 8, "pigm_id": {"1": 3.26}},
+    {"product_id": 7, "pigm_id": {"3": 1.75}},
+    {"product_id": 10, "pigm_id": {"1": 1.505}},
+    {"product_id": 12, "pigm_id": {"1": 0.35}},
+    {"product_id": 14, "pigm_id": {"1": 0.11, "6": 19.36}},
+    {"product_id": 15, "pigm_id": {"5": 15.71, "6": 15.72}},
+    {"product_id": 17, "pigm_id": {"1": 0.02, "4": 1.02}},
+    {"product_id": 18, "pigm_id": {"4": 0.48, "5": 0.1, "7": 0.1}},
+    {"product_id": 9, "pigm_id": {"4": 28.29}}
+  ],
+      "formula_pallet_fact": [
+          {
+              "product_id": 2,
+              "pigm_id": {
+                  "1": "0.0004105"
+              }
+          },
+          {
+              "product_id": 3,
+              "pigm_id": {
+                  "2": "0.0001535"
+              }
+          },
+          {
+              "product_id": 4,
+              "pigm_id": {
+                  "1": "0.0000766"
+              }
+          },
+          {
+              "product_id": 8,
+              "pigm_id": {
+                  "1": "0.0000251"
+              }
+          },
+          {
+              "product_id": 7,
+              "pigm_id": {
+                  "3": "0.0000135"
+              }
+          },
+          {
+              "product_id": 10,
+              "pigm_id": {
+                  "1": "0.0000115"
+              }
+          },
+          {
+              "product_id": 12,
+              "pigm_id": {
+                  "1": "0.0000028"
+              }
+          },
+          {
+              "product_id": 14,
+              "pigm_id": {
+                  "1": "0.0000009",
+                  "6": "0.0001490"
+              }
+          },
+          {
+              "product_id": 15,
+              "pigm_id": {
+                  "5": "0.0001209",
+                  "6": "0.0001209"
+              }
+          },
+          {
+              "product_id": 17,
+              "pigm_id": {
+                  "1": "0.0000002",
+                  "4": "0.0000079"
+              }
+          },
+          {
+              "product_id": 18,
+              "pigm_id": {
+                  "4": "0.0000037",
+                  "7": "0.0000008",
+                  "6": "0.0000008"
+              }
+          },
+          {
+              "product_id": 9,
+              "pigm_id": {
+                  "4": "0.0002176"
+              }
+          }
+      ]
+  ,
+
+  "set_parameters": [
+    { "parameter": "assumption_type", "value": "lineal" },
+    { "parameter": "year", "value": 2024 },
+    { "parameter": "max_sbe_unit_year", "value": 91900000 },
+    { "parameter": "unit_per_car", "value": 6000 },
+    { "parameter": "unit_per_pallet", "value": 600 },
+    { "parameter": "max_cap_day", "value": 44 }
+  ],
+  "dynamic_additive": [
+    { "pigm_id": 1, "max_per_week": 3000 },
+    { "pigm_id": 2, "max_per_week": 1500 },
+    { "pigm_id": 3, "max_per_week": 800 },
+    { "pigm_id": 4, "max_per_week": 4000 },
+    { "pigm_id": 5, "max_per_week": 2000 },
+    { "pigm_id": 6, "max_per_week": 3000 },
+    { "pigm_id": 7, "max_per_week": 1000 }
+  ],
+    "schedule": [
+        {
+            "id": 1,
+            "product_id": 1,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 2,
+            "product_id": 2,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 178
+        },
+        {
+            "id": 3,
+            "product_id": 3,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 192
+        },
+        {
+            "id": 4,
+            "product_id": 4,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 177
+        },
+        {
+            "id": 5,
+            "product_id": 5,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 158
+        },
+        {
+            "id": 6,
+            "product_id": 6,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 160
+        },
+        {
+            "id": 7,
+            "product_id": 7,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 161
+        },
+        {
+            "id": 8,
+            "product_id": 8,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 173
+        },
+        {
+            "id": 9,
+            "product_id": 9,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 182
+        },
+        {
+            "id": 10,
+            "product_id": 10,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 156
+        },
+        {
+            "id": 11,
+            "product_id": 11,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 156
+        },
+        {
+            "id": 12,
+            "product_id": 12,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 13,
+            "product_id": 13,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 177
+        },
+        {
+            "id": 14,
+            "product_id": 14,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 174
+        },
+        {
+            "id": 15,
+            "product_id": 15,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 16,
+            "product_id": 16,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 17,
+            "product_id": 17,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 176
+        },
+        {
+            "id": 18,
+            "product_id": 18,
+            "week": 27,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 19,
+            "product_id": 1,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 20,
+            "product_id": 2,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 21,
+            "product_id": 3,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 173
+        },
+        {
+            "id": 22,
+            "product_id": 4,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 160
+        },
+        {
+            "id": 23,
+            "product_id": 5,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 177
+        },
+        {
+            "id": 24,
+            "product_id": 6,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 25,
+            "product_id": 7,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 164
+        },
+        {
+            "id": 26,
+            "product_id": 8,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 27,
+            "product_id": 9,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 162
+        },
+        {
+            "id": 28,
+            "product_id": 10,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 29,
+            "product_id": 11,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 30,
+            "product_id": 12,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 173
+        },
+        {
+            "id": 31,
+            "product_id": 13,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 177
+        },
+        {
+            "id": 32,
+            "product_id": 14,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 33,
+            "product_id": 15,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 175
+        },
+        {
+            "id": 34,
+            "product_id": 16,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 35,
+            "product_id": 17,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 36,
+            "product_id": 18,
+            "week": 28,
+            "year": 2025,
+            "product_demand": 173
+        },
+        {
+            "id": 37,
+            "product_id": 1,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 38,
+            "product_id": 2,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 165
+        },
+        {
+            "id": 39,
+            "product_id": 3,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 40,
+            "product_id": 4,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 41,
+            "product_id": 5,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 175
+        },
+        {
+            "id": 42,
+            "product_id": 6,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 175
+        },
+        {
+            "id": 43,
+            "product_id": 7,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 44,
+            "product_id": 8,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 45,
+            "product_id": 9,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 164
+        },
+        {
+            "id": 46,
+            "product_id": 10,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 177
+        },
+        {
+            "id": 47,
+            "product_id": 11,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 48,
+            "product_id": 12,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 49,
+            "product_id": 13,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 50,
+            "product_id": 14,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 164
+        },
+        {
+            "id": 51,
+            "product_id": 15,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 52,
+            "product_id": 16,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 172
+        },
+        {
+            "id": 53,
+            "product_id": 17,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 54,
+            "product_id": 18,
+            "week": 29,
+            "year": 2025,
+            "product_demand": 165
+        },
+        {
+            "id": 55,
+            "product_id": 1,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 56,
+            "product_id": 2,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 57,
+            "product_id": 3,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 58,
+            "product_id": 4,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 59,
+            "product_id": 5,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 174
+        },
+        {
+            "id": 60,
+            "product_id": 6,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 61,
+            "product_id": 7,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 62,
+            "product_id": 8,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 63,
+            "product_id": 9,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 172
+        },
+        {
+            "id": 64,
+            "product_id": 10,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 65,
+            "product_id": 11,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 66,
+            "product_id": 12,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 67,
+            "product_id": 13,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 68,
+            "product_id": 14,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 172
+        },
+        {
+            "id": 69,
+            "product_id": 15,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 70,
+            "product_id": 16,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 71,
+            "product_id": 17,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 72,
+            "product_id": 18,
+            "week": 30,
+            "year": 2025,
+            "product_demand": 172
+        },
+        {
+            "id": 73,
+            "product_id": 1,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 74,
+            "product_id": 2,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 75,
+            "product_id": 3,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 174
+        },
+        {
+            "id": 76,
+            "product_id": 4,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 77,
+            "product_id": 5,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 78,
+            "product_id": 6,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 79,
+            "product_id": 7,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 80,
+            "product_id": 8,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 81,
+            "product_id": 9,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 82,
+            "product_id": 10,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 83,
+            "product_id": 11,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 84,
+            "product_id": 12,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 85,
+            "product_id": 13,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 168
+        },
+        {
+            "id": 86,
+            "product_id": 14,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 87,
+            "product_id": 15,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 88,
+            "product_id": 16,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 173
+        },
+        {
+            "id": 89,
+            "product_id": 17,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 90,
+            "product_id": 18,
+            "week": 31,
+            "year": 2025,
+            "product_demand": 176
+        },
+        {
+            "id": 91,
+            "product_id": 1,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 92,
+            "product_id": 2,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 93,
+            "product_id": 3,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 174
+        },
+        {
+            "id": 94,
+            "product_id": 4,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 95,
+            "product_id": 5,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 96,
+            "product_id": 6,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 97,
+            "product_id": 7,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 98,
+            "product_id": 8,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 169
+        },
+        {
+            "id": 99,
+            "product_id": 9,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 100,
+            "product_id": 10,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 171
+        },
+        {
+            "id": 101,
+            "product_id": 11,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 102,
+            "product_id": 12,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 167
+        },
+        {
+            "id": 103,
+            "product_id": 13,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 104,
+            "product_id": 14,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 105,
+            "product_id": 15,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 172
+        },
+        {
+            "id": 106,
+            "product_id": 16,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 166
+        },
+        {
+            "id": 107,
+            "product_id": 17,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 170
+        },
+        {
+            "id": 108,
+            "product_id": 18,
+            "week": 32,
+            "year": 2025,
+            "product_demand": 165
+        }
+    ]
+}
